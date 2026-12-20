@@ -1,7 +1,6 @@
 # Student Management System
 
-**Author:** [Your Name]
-**Course / Module:** [Course Name]
+**Author:** Saksham Thapa
 **Language:** Python 3 (run in Google Colab)
 
 ---
